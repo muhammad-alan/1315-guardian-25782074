@@ -1,0 +1,11 @@
+hostname S3-074
+service timestamps log datetime msec
+logging host 10.0.137.2 transport udp port 514
+
+
+vlan 50
+ name SFS_32
+exit
+vlan 60
+ name SFS_37
+exit

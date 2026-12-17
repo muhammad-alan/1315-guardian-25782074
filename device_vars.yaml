@@ -1,0 +1,70 @@
+nodes:
+  - device_type: cisco_ios
+    hostname: Router-074
+    host: 192.168.10.10
+    username: alan
+    password: "123"
+    secret: "123"
+    loopback_id: 0
+    loopback_ip: 10.99.99.1
+    loopback_mask: 255.255.255.255
+
+  - device_type: cisco_ios
+    hostname: S1-074
+    host: 192.168.10.20
+    username: alan
+    password: "123"
+    secret: "123"
+    vlans:
+      - id: 10
+        name: MANAGEMENT
+      - id: 20
+        name: GD_A
+
+  - device_type: cisco_ios
+    hostname: S2-074
+    host: 192.168.10.30
+    username: alan
+    password: "123"
+    secret: "123"
+    vlans:
+      - id: 30
+        name: GKB_29
+      - id: 40
+        name: GKB_37
+
+  - device_type: cisco_ios
+    hostname: S3-074
+    host: 192.168.10.40
+    username: alan
+    password: "123"
+    secret: "123"
+    vlans:
+      - id: 50
+        name: SFS_32
+      - id: 60
+        name: SFS_37
+
+  - device_type: cisco_ios
+    hostname: S4-074
+    host: 192.168.10.50
+    username: alan
+    password: "123"
+    secret: "123"
+    vlans:
+      - id: 70
+        name: CPS_1
+
+  - device_type: cisco_ios
+    hostname: S5-074
+    host: 192.168.10.60
+    username: alan
+    password: "123"
+    secret: "123"
+    vlans:
+      - id: 80
+        name: IOT_DEVICES
+      - id: 90
+        name: CCTV_MONITOR
+
+

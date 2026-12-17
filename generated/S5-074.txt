@@ -1,0 +1,11 @@
+hostname S5-074
+service timestamps log datetime msec
+logging host 10.0.137.2 transport udp port 514
+
+
+vlan 80
+ name IOT_DEVICES
+exit
+vlan 90
+ name CCTV_MONITOR
+exit

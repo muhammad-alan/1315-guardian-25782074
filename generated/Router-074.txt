@@ -1,0 +1,7 @@
+hostname Router-074
+service timestamps log datetime msec
+logging host 10.0.137.2 transport udp port 514
+
+interface Loopback0
+ip address 10.99.99.1 255.255.255.255
+no shutdown

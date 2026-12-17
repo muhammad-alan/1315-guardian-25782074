@@ -1,0 +1,8 @@
+hostname S4-074
+service timestamps log datetime msec
+logging host 10.0.137.2 transport udp port 514
+
+
+vlan 70
+ name CPS_1
+exit

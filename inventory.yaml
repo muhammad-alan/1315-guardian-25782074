@@ -1,0 +1,42 @@
+
+all:
+  children:
+    routers:
+      hosts:
+        R1:
+          ansible_host: 192.168.10.147
+
+
+    switches:
+      hosts:
+        CORE:
+          ansible_host: 192.168.10.21
+        S1:
+          ansible_host: 192.168.10.22
+        S2:
+          ansible_host: 192.168.10.23
+        S3:
+          ansible_host: 192.168.10.24
+        S4:
+          ansible_host: 192.168.10.25
+        S5:
+          ansible_host: 192.168.10.26
+
+
+
+  vars:
+
+    ansible_user: alan
+
+    ansible_password: "123"
+
+    ansible_connection: network_cli
+
+    ansible_network_os: ios
+
+    ansible_become: true
+
+    ansible_become_method: enable
+
+    ansible_become_password: "123"
+

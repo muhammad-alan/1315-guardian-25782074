@@ -1,0 +1,11 @@
+hostname S1-074
+service timestamps log datetime msec
+logging host 10.0.137.2 transport udp port 514
+
+
+vlan 10
+ name MANAGEMENT
+exit
+vlan 20
+ name GD_A
+exit

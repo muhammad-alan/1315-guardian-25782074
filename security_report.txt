@@ -1,0 +1,38 @@
+SECURITY DEPLOYMENT REPORT
+==========================
+
+Node    : Router
+IP      : 192.168.10.10
+Status  : Success
+Message : Configuration deployed successfully
+
+Node    : S1
+IP      : 192.168.10.20
+Status  : Success
+Message : Configuration deployed successfully
+
+Node    : S2
+IP      : 192.168.10.30
+Status  : Failed
+Message : Connection to device timed-out: cisco_ios 192.168.10.30:22
+
+Node    : S3
+IP      : 192.168.10.40
+Status  : Success
+Message : Configuration deployed successfully
+
+Node    : S4
+IP      : 192.168.10.50
+Status  : Success
+Message : Configuration deployed successfully
+
+Node    : S5
+IP      : 192.168.10.60
+Status  : Success
+Message : Configuration deployed successfully
+
+==========================
+Success Nodes : 5
+Failed Nodes  : 1
+Total Nodes   : 6
+Execution Time: 18.55 seconds

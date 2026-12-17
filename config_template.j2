@@ -1,0 +1,17 @@
+hostname {{ hostname }}
+service timestamps log datetime msec
+logging host 10.0.137.2 transport udp port 514
+
+{% if loopback_id is defined %}
+interface Loopback{{ loopback_id }}
+ip address {{ loopback_ip }} {{ loopback_mask }}
+no shutdown
+{% endif %}
+
+{% if vlans is defined %}
+{% for vlan in vlans %}
+vlan {{ vlan.id }}
+ name {{ vlan.name }}
+exit
+{% endfor %}
+{% endif %}

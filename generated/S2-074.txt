@@ -1,0 +1,11 @@
+hostname S2-074
+service timestamps log datetime msec
+logging host 10.0.137.2 transport udp port 514
+
+
+vlan 30
+ name GKB_29
+exit
+vlan 40
+ name GKB_37
+exit

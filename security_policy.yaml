@@ -1,0 +1,19 @@
+security_policy:
+
+  -obj1:
+    - interface Ethernet0/3
+    - description DISABLED_BY_SECURITY
+    - shutdown
+
+
+  -obj2:
+
+    - ip access-list extended SEC_HARDEN_IN
+    - permit tcp any any eq 22
+    - deny icmp any any
+
+
+  obj3:
+
+    - interface Ethernet0/0
+    - ip access-group SEC_HARDEN_IN in

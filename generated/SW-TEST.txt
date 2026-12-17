@@ -1,0 +1,8 @@
+hostname SW-TEST
+service timestamps log datetime msec
+logging host 10.0.137.2 transport udp port 514
+
+
+vlan 999
+ name TEST_VLAN
+exit
